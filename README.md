@@ -14,7 +14,7 @@
 
 <br/><br/>
 
-<img src="./assets/stats.svg" width="100%" alt="5 apps on Google Play · 4.9★ average rating · 840+ total installs · 46+ Play Store reviews"/>
+<img src="./assets/stats.svg?v=20261209" width="100%" alt="5 apps on Google Play · 4.9★ average rating · 840+ total installs · 46+ Play Store reviews"/>
 
 </div>
 
