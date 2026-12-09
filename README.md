@@ -1,275 +1,243 @@
-<!-- 🤖 com.krish.profile · build variant: release -->
+<!-- Styled to match https://krish.catalystcorestudios.com — assets in /assets are generated, not hand-drawn. -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:073042,50:0F9D58,100:3DDC84&height=270&section=header&text=Krish%20Kumar%20Chaurasia&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=🤖%20Android%20Developer%20%E2%80%A2%20Founder%20@%20CatalystCore%20Studios&descAlignY=60&descSize=18" width="100%"/>
+<a href="https://krish.catalystcorestudios.com/"><img src="./assets/banner.svg" width="100%" alt="Krish Chaurasia — Android Developer and Indie App Builder, founder of CatalystCore Studios"/></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2400&pause=600&color=3DDC84&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=130&lines=%24+adb+shell+am+start+-n+com.krish%2F.MainActivity;%3E+Starting%3A+Intent+%7B+cmp%3Dcom.krish%2F.Developer+%7D;%3E+Loading+Kotlin+%2B+Jetpack+Compose+...+%E2%9C%85;%3E+Hello%2C+World!+%F0%9F%A4%96+Welcome+to+my+profile" alt="adb boot"/>
+<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=17&duration=2600&pause=900&color=E8471F&center=true&vCenter=true&width=760&height=40&lines=%3E+Building+Android+apps+people+actually+use;%3E+5+apps+live+%C2%B7+4.9%E2%98%85+average+%C2%B7+755%2B+installs;%3E+Kotlin+%2B+Jetpack+Compose+%E2%80%94+idea+%E2%86%92+Play+Store" alt="Building Android apps people actually use"/>
+
+<a href="https://krish.catalystcorestudios.com/"><img src="https://img.shields.io/badge/Portfolio-E8471F?style=for-the-badge&logo=googlechrome&logoColor=F5F3EE" alt="Portfolio"/></a>
+<a href="https://play.google.com/store/apps/developer?id=CatalystCore+Studios"><img src="https://img.shields.io/badge/Google%20Play-0E1410?style=for-the-badge&logo=googleplay&logoColor=E8471F" alt="Google Play"/></a>
+<a href="https://www.catalystcorestudios.com"><img src="https://img.shields.io/badge/CatalystCore%20Studios-0E1410?style=for-the-badge&logo=android&logoColor=E8471F" alt="CatalystCore Studios"/></a>
+<a href="https://www.linkedin.com/in/krish-kumar-chaurasia-073a91310/"><img src="https://img.shields.io/badge/LinkedIn-0E1410?style=for-the-badge&logo=linkedin&logoColor=E8471F" alt="LinkedIn"/></a>
+<a href="https://krishjournal.hashnode.dev"><img src="https://img.shields.io/badge/Blog-0E1410?style=for-the-badge&logo=hashnode&logoColor=E8471F" alt="Blog"/></a>
+<a href="mailto:krishchaurasia890@gmail.com"><img src="https://img.shields.io/badge/Email-0E1410?style=for-the-badge&logo=gmail&logoColor=E8471F" alt="Email"/></a>
+
+<br/><br/>
+
+<img src="./assets/stats.svg" width="100%" alt="5 apps on Google Play · 4.9★ average rating · 755+ total installs · 45+ Play Store reviews"/>
+
+</div>
 
 <br/>
 
-<a href="https://play.google.com/store/apps/developer?id=CatalystCore+Studios"><img src="https://img.shields.io/badge/Google%20Play-CatalystCore%20Studios-3DDC84?style=for-the-badge&logo=googleplay&logoColor=white&labelColor=073042"/></a>
-<a href="https://www.linkedin.com/in/krish-kumar-chaurasia-073a91310/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:krishchaurasia890@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://krish.catalystcorestudios.com/"><img src="https://img.shields.io/badge/Portfolio-3DDC84?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-<a href="https://instagram.com/your_handle"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-
-<img src="https://komarev.com/ghpvc/?username=Krish-tech08&color=3DDC84&style=for-the-badge&label=📲+INSTALLS+(VIEWS)"/>
-<a href="https://github.com/Krish-tech08"><img src="https://img.shields.io/github/followers/Krish-tech08?style=for-the-badge&color=0F9D58&labelColor=073042&label=🔔+SUBSCRIBERS"/></a>
-<img src="https://img.shields.io/badge/minSdk-Curiosity-3DDC84?style=for-the-badge&labelColor=073042"/>
-<img src="https://img.shields.io/badge/targetSdk-Production-3DDC84?style=for-the-badge&labelColor=073042"/>
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<!-- ═══════════════════ MANIFEST ═══════════════════ -->
-## 📄 AndroidManifest.xml
+<!-- ═══════════ 01 ABOUT ═══════════ -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-about-dark.svg"/><img src="./assets/h-about-light.svg" width="100%" alt="01 About"/></picture>
 
 <table>
 <tr>
-<td width="55%" valign="top">
+<td width="58%" valign="middle">
 
-```xml
-<manifest package="com.krish.developer">
+### I TURN IDEAS INTO REAL PRODUCTS.
 
-    <uses-permission android:name="BUILD_REAL_PRODUCTS" />
-    <uses-permission android:name="SHIP_TO_PLAY_STORE" />
-    <uses-permission android:name="DRINK_UNLIMITED_COFFEE" />
+I'm a CSE student and Android developer. I learn by **building and shipping actual projects** rather than only following tutorials.
 
-    <application
-        android:label="Krish Kumar Chaurasia"
-        android:role="Android Developer"
-        android:studio="CatalystCore Studios"
-        android:location="India 🇮🇳"
-        android:theme="@style/Theme.Material3.Dark">
+I work mainly with **Kotlin and Jetpack Compose**, and I'm interested in product engineering, mobile development and building startups.
 
-        <activity android:name=".BuildActivity"
-            android:exported="true">
-            <intent-filter>
-                <action android:name="COLLABORATE" />
-                <action android:name="OPEN_SOURCE" />
-            </intent-filter>
-        </activity>
+Right now I'm building **[CatalystCore Studios](https://www.catalystcorestudios.com)** — an independent, founder-led studio shipping simple, useful Android apps to real users.
 
-    </application>
-</manifest>
-```
+`// Android Apps` `// Product Development` `// Developer Tools` `// Mobile UX` `// App Publishing`
 
 </td>
-<td width="45%" valign="top">
+<td width="42%" align="center" valign="middle">
 
-```text
-📟 Logcat — tag: SkillTree
-──────────────────────────────────
-D/Kotlin    ██████████████████░░ 90
-D/Compose   █████████████████░░░ 85
-D/MVVM      ████████████████░░░░ 80
-D/Firebase  ████████████████░░░░ 80
-D/Room      ███████████████░░░░░ 75
-D/Coroutine ██████████████░░░░░░ 70
-D/AI-APIs   ██████████████░░░░░░ 70
-I/Shipping  ████████████████████ MAX
-──────────────────────────────────
-I/Status: 🟢 RUNNING · open to collab
-W/Coffee: low battery, refilling ☕
-```
-<!-- ✏️ Adjust the bars to match your own levels -->
+<img src="./assets/portrait.png" width="300" alt="Illustrated portrait of Krish Chaurasia"/>
+
+<sub><b>KRISH CHAURASIA</b> · <code>// ANDROID DEV</code></sub>
 
 </td>
 </tr>
 </table>
 
-<!-- ═══════════════════ LIFECYCLE ═══════════════════ -->
-## 🔄 My Activity Lifecycle — CatalystCore Studios
-
-<div align="center">
-
-> *An independent, founder-led product studio. No demo apps — **real products for real users.***
-
-```
-        ┌──────────────┐
-        │  onCreate()  │  🔨 BUILD       → turn ideas into working apps
-        └──────┬───────┘
-               ▼
-        ┌──────────────┐
-        │  onStart()   │  🧪 EXPERIMENT  → not every idea has to win
-        └──────┬───────┘
-               ▼
-        ┌──────────────┐
-        │  onResume()  │  🚢 SHIP        → real users > assumptions
-        └──────┬───────┘
-               ▼
-        ┌──────────────┐
-        │  onPause()   │  📚 LEARN       → every release teaches something
-        └──────┬───────┘
-               ▼
-        ┌──────────────┐
-        │ onRestart()  │  🌱 GROW        → better product, better process
-        └──────┬───────┘
-               │
-               └──────► back to onCreate()  🔁  (never onDestroy)
-```
-
-</div>
-
-<!-- ═══════════════════ RELEASES ═══════════════════ -->
-## 🚀 Production Releases — Live on Google Play
+<!-- ═══════════ 02 SHIPPED APPS ═══════════ -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-apps-dark.svg"/><img src="./assets/h-apps-light.svg" width="100%" alt="02 Shipped Apps"/></picture>
 
 <table>
 <tr>
-<td width="50%" align="center" valign="top">
+<td width="110" align="center" valign="top"><a href="https://play.google.com/store/apps/details?id=com.catlystcore.pdfandimagetoolkit"><img src="./assets/apps/pdf-image-toolkit.png" width="88" alt="PDF & Image Toolkit icon"/></a></td>
+<td valign="top">
 
-<img src="https://img.shields.io/badge/track-production-3DDC84?style=flat-square&labelColor=073042"/>
-<img src="https://img.shields.io/badge/build-release%20✅-3DDC84?style=flat-square&labelColor=073042"/>
+**PDF & IMAGE TOOLKIT** &nbsp;·&nbsp; ⭐ **4.9** · 27 reviews · **474** installs
 
-### ⚔️ Grind Quest
-**Habit Tracker RPG**
+One offline toolkit for everyday file tasks — a built-in PDF Viewer, Word & PowerPoint to PDF, and 15+ PDF and 13+ image tools to merge, split, compress, convert, resize and crop. All private, on-device.
 
-Turn real-life goals into quests. Earn XP, climb an **8-tier rank system** from Beginner to Master, unlock new quests and beat procrastination in a dark & gold *Guild Board* UI.
-
-`Kotlin` `Jetpack Compose` `Room DB`
-
-<a href="https://play.google.com/store/apps/details?id=com.catalystcore.grindquest&pcampaignid=web_share"><img src="https://img.shields.io/badge/GET%20IT%20ON-Google%20Play-3DDC84?style=for-the-badge&logo=googleplay&logoColor=white&labelColor=073042"/></a>
+<sub><code>// Kotlin</code> <code>// Jetpack Compose</code> <code>// Android SDK</code> &nbsp; <a href="https://play.google.com/store/apps/details?id=com.catlystcore.pdfandimagetoolkit"><b>Google Play ↗</b></a></sub>
 
 </td>
-<td width="50%" align="center" valign="top">
+</tr>
+<tr>
+<td align="center" valign="top"><a href="https://play.google.com/store/apps/details?id=com.catalystcore.grindquest"><img src="./assets/apps/grind-quest.png" width="88" alt="Grind Quest icon"/></a></td>
+<td valign="top">
 
-<img src="https://img.shields.io/badge/track-production-3DDC84?style=flat-square&labelColor=073042"/>
-<img src="https://img.shields.io/badge/build-release%20✅-3DDC84?style=flat-square&labelColor=073042"/>
+**GRIND QUEST** &nbsp;·&nbsp; ⭐ **4.8** · 18 reviews · **139** installs
 
-### 📄 PDF & Image Toolkit
-**Offline Utility Suite**
+Turns real-life habits and goals into an RPG — create quests, earn XP, climb levels and ranks, and keep momentum with Daily Challenges, streaks and unlockable rewards.
 
-PDF and image tools that run **100% on-device**: fast, private, and no internet permission needed for the core features.
+<sub><code>// Kotlin</code> <code>// Jetpack Compose</code> <code>// Room</code> <code>// Play Billing</code> &nbsp; <a href="https://play.google.com/store/apps/details?id=com.catalystcore.grindquest"><b>Google Play ↗</b></a></sub>
 
-`Kotlin` `Jetpack Compose`
+</td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="https://play.google.com/store/apps/details?id=com.catlystcore.bulkfilerename"><img src="./assets/apps/bulk-file-renamer.png" width="88" alt="Bulk File Renamer icon"/></a></td>
+<td valign="top">
 
-<a href="https://play.google.com/store/apps/details?id=com.catlystcore.pdfandimagetoolkit"><img src="https://img.shields.io/badge/GET%20IT%20ON-Google%20Play-3DDC84?style=for-the-badge&logo=googleplay&logoColor=white&labelColor=073042"/></a>
+**BULK FILE RENAMER** &nbsp;`NEW`&nbsp; ⭐ **4.9** · **58** installs
+
+Rename many files at once — replace text, add a prefix or suffix, number files or change extensions, stack rules, preview every new name first and undo from History. Pro adds regex, presets and subfolders.
+
+<sub><code>// Android</code> <code>// Productivity</code> <code>// Offline</code> <code>// Free + Pro</code> &nbsp; <a href="https://play.google.com/store/apps/details?id=com.catlystcore.bulkfilerename"><b>Google Play ↗</b></a></sub>
+
+</td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="https://play.google.com/store/apps/details?id=com.catalystcore.upora"><img src="./assets/apps/upora.png" width="88" alt="Upora icon"/></a></td>
+<td valign="top">
+
+**UPORA** &nbsp;`NEW`&nbsp; ⭐ **4.9** · **50** installs
+
+An arcade stacking game where timing and precision make all the difference — stack moving blocks, build taller towers, explore Night City and Fairy Forest, and unlock block skins.
+
+<sub><code>// Android</code> <code>// Arcade Game</code> <code>// 3 Game Modes</code> &nbsp; <a href="https://play.google.com/store/apps/details?id=com.catalystcore.upora"><b>Google Play ↗</b></a></sub>
+
+</td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="https://play.google.com/store/apps/details?id=com.catalystcore.idphotomaker"><img src="./assets/apps/id-photo-maker.png" width="88" alt="ID Photo Maker icon"/></a></td>
+<td valign="top">
+
+**ID PHOTO MAKER** &nbsp;·&nbsp; ⭐ **4.9** · **34** installs
+
+Passport and ID photos straight from your phone — standard or custom sizes, background colours, auto-fit, JPG export and print-ready PDF sheets. Premium adds HD background removal.
+
+<sub><code>// Kotlin</code> <code>// Jetpack Compose</code> <code>// Android SDK</code> &nbsp; <a href="https://play.google.com/store/apps/details?id=com.catalystcore.idphotomaker"><b>Google Play ↗</b></a></sub>
 
 </td>
 </tr>
 </table>
 
-<p align="center">⭐ <i>Installed one? A rating or review is the best <code>onActivityResult()</code> a small studio can get.</i></p>
+<p align="center"><sub>Ratings from Google Play · installs from Play Console, Dec 2026 · <i>Installed one? A rating or review means a lot to a small studio.</i></sub></p>
 
-<!-- ═══════════════════ MODULES ═══════════════════ -->
-## 🧩 Other Modules in `settings.gradle.kts`
+<!-- ═══════════ 03 EXPERIENCE ═══════════ -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-experience-dark.svg"/><img src="./assets/h-experience-light.svg" width="100%" alt="03 Experience"/></picture>
 
-<div align="center">
+<table>
+<tr>
+<td width="36%" valign="top">
 
-| Module | What it does | Stack |
-|---|---|---|
-| [`:bookx`](https://github.com/Krish-tech08/BookX) 📚 | Upload, browse & explore books | `Kotlin` `Firebase` `MVVM` |
-| [`:eduspark`](https://github.com/Krish-tech08/EduSpark) 🎓 | AI study buddy with Gemini chatbot & gamified quizzes | `Kotlin` `Gemini AI` `Firebase` |
-| [`:monastery-verse`](https://github.com/Krish-tech08/Monestry-Verse-SIH-) 🏯 | Sikkim's monasteries with panoramas, Maps & AI search · **SIH** | `Kotlin` `Maps SDK` `Gemini AI` |
-| [`:orbit-ops`](https://github.com/Krish-tech08/Orbit-Ops-NasaSpace-AppChallange) 🛸 | Space exploration app · **NASA Space Apps** | `Kotlin` `NASA API` `AI` |
-| [`:zesto`](https://github.com/Krish-tech08/Zesto-Food-delivery-App-) 🍕 | Food delivery with real-time ordering | `Kotlin` `Firebase` |
-| [`:lost-and-found`](https://github.com/Krish-tech08/Lost-Found-App) 🔍 | Community lost-item tracker | `Kotlin` `Firebase` |
+### FOUNDER & ANDROID DEVELOPER
+**[CatalystCore Studios ↗](https://www.catalystcorestudios.com)**<br/>
+<code>Jul 2026 — Present</code>
 
-</div>
+</td>
+<td valign="top">
 
-<!-- ═══════════════════ DEPENDENCIES ═══════════════════ -->
-## 🛠️ build.gradle.kts
+`01` &nbsp;Founded and lead the studio end to end — product direction, priorities and release decisions<br/>
+`02` &nbsp;Shipped 5 Android apps to Google Play, rated 4.9★ on average with 750+ installs<br/>
+`03` &nbsp;Built and launched paid features on Google Play Billing — lifetime unlocks, monthly plans and 7-day passes — and converted free users into paying customers<br/>
+`04` &nbsp;Ran marketing and Google Ads campaigns to acquire users, and wrote the Play Store listings<br/>
+`05` &nbsp;Designed and built the apps in Kotlin and Jetpack Compose, offline-first with files kept on-device<br/>
+`06` &nbsp;Shipped updates driven by ratings, reviews and user feedback
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### ANDROID DEVELOPER
+**Vidagdhan Technologies Pvt. Ltd.**<br/>
+<code>2025 — Present</code>
+
+</td>
+<td valign="top">
+
+`01` &nbsp;Android application development with Kotlin and Jetpack Compose<br/>
+`02` &nbsp;REST API integration for backend-connected apps<br/>
+`03` &nbsp;Authentication and device workflows<br/>
+`04` &nbsp;Firebase and backend integrations<br/>
+`05` &nbsp;Production debugging on live applications<br/>
+`06` &nbsp;Git/GitHub workflows and CI/CD
+
+</td>
+</tr>
+</table>
+
+<!-- ═══════════ 04 SELECTED WORK ═══════════ -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-work-dark.svg"/><img src="./assets/h-work-light.svg" width="100%" alt="04 Selected Work"/></picture>
+
+| | Project | What it does | Stack |
+|:-:|---|---|---|
+| `01` | **[Monastery Verse ↗](https://github.com/Krish-tech08/Monestry-Verse-SIH-)** | Sikkim's monasteries with panoramas, Maps & AI search · **Smart India Hackathon** | `// Kotlin` `// Maps SDK` `// Gemini AI` |
+| `02` | **[Orbit Ops ↗](https://github.com/Krish-tech08/Orbit-Ops-NasaSpace-AppChallange)** | Space exploration app · **NASA Space Apps Challenge** | `// Kotlin` `// NASA API` `// AI` |
+| `03` | **[EduSpark ↗](https://github.com/Krish-tech08/EduSpark)** | AI study buddy with a Gemini chatbot & gamified quizzes | `// Kotlin` `// Gemini AI` `// Firebase` |
+| `04` | **[BookX ↗](https://github.com/Krish-tech08/BookX)** | Upload, browse & explore books | `// Kotlin` `// Firebase` `// MVVM` |
+| `05` | **[Zesto ↗](https://github.com/Krish-tech08/Zesto-Food-delivery-App-)** | Food delivery with real-time ordering | `// Kotlin` `// Firebase` |
+| `06` | **[Lost & Found ↗](https://github.com/Krish-tech08/Lost-Found-App)** | Community lost-item tracker | `// Kotlin` `// Firebase` |
+
+<!-- ═══════════ 05 STACK ═══════════ -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-stack-dark.svg"/><img src="./assets/h-stack-light.svg" width="100%" alt="05 What I Build With"/></picture>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-```kotlin
-dependencies {
-    // 🎨 UI
-    implementation("androidx.compose:material3")
-    implementation("xml-layouts:classic")
+**ANDROID**<br/>
+`Kotlin` `Java` `Jetpack Compose` `Material 3` `XML Layouts` `Android SDK` `Room` `Navigation` `Coroutines` `Flow` `MVVM` `Clean Architecture` `Play Billing`
 
-    // 🏗️ Architecture
-    implementation("mvvm:clean-architecture")
-    implementation("kotlinx:coroutines")
-
-    // 💾 Data
-    implementation("androidx.room")
-    implementation("firebase:firestore-auth-fcm")
-    implementation("squareup:retrofit")
-
-    // 🤖 AI & APIs
-    implementation("google:gemini")
-    implementation("groq + openai")
-    implementation("google:mlkit")
-    implementation("google:maps")
-
-    // ☕ Runtime
-    runtimeOnly("coffee:unlimited")
-}
-```
+**AI & APIS**<br/>
+`Gemini` `OpenAI` `Groq` `ML Kit` `Google Maps` `Retrofit` `REST APIs`
 
 </td>
-<td width="50%" valign="top" align="center">
+<td width="50%" valign="top">
 
-**🤖 Android Core**<br/>
-<img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,gradle&perline=4" />
+**BACKEND**<br/>
+`Firebase` `Firestore` `FCM` `Node.js` `Express` `FastAPI` `SQLite`
 
-<br/>
-
-**💾 Backend & Data**<br/>
-<img src="https://skillicons.dev/icons?i=firebase,sqlite&perline=4" />
-
-<br/>
-
-**🔧 Tooling**<br/>
-<img src="https://skillicons.dev/icons?i=git,github,figma,postman&perline=4" />
-
-<br/>
-
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-![Material 3](https://img.shields.io/badge/Material%203-757575?style=for-the-badge&logo=materialdesign&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+**DEVOPS & TOOLS**<br/>
+`Git` `GitHub` `GitHub Actions` `Gradle` `CI/CD` `AWS` `Android Studio` `VS Code` `Figma` `Postman`
 
 </td>
 </tr>
 </table>
 
-<!-- ═══════════════════ STATS ═══════════════════ -->
-## 📊 Android Vitals (GitHub Stats)
+<p align="center"><img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,gradle,firebase,sqlite,nodejs,aws,git,github,figma,postman&perline=12" alt="Kotlin, Java, Android Studio, Gradle, Firebase, SQLite, Node.js, AWS, Git, GitHub, Figma, Postman"/></p>
+
+<!-- ═══════════ 06 BLOG ═══════════ -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-blog-dark.svg"/><img src="./assets/h-blog-light.svg" width="100%" alt="06 Blog"/></picture>
+
+<!-- BLOG-POST-LIST:START -->
+- **[Why I Chose Android Development](https://krishjournal.hashnode.dev/why-i-chose-android-development)** · <code>Jun 27, 2026</code>
+<!-- BLOG-POST-LIST:END -->
+
+<sub>From <b>[Krish's Engineering Journal ↗](https://krishjournal.hashnode.dev)</b> — updated automatically every day.</sub>
+
+<!-- ═══════════ 07 GITHUB VITALS ═══════════ -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-vitals-dark.svg"/><img src="./assets/h-vitals-light.svg" width="100%" alt="07 GitHub Vitals"/></picture>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Krish-tech08&show_icons=true&hide_border=true&bg_color=073042&title_color=3DDC84&icon_color=3DDC84&text_color=E8F5E9&count_private=true&rank_icon=github" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krish-tech08&layout=compact&hide_border=true&bg_color=073042&title_color=3DDC84&text_color=E8F5E9&langs_count=6" height="170"/>
+<img src="https://streak-stats.demolab.com/?user=Krish-tech08&hide_border=true&border_radius=16&background=0E1410&stroke=E8471F&ring=E8471F&fire=E8471F&currStreakNum=F5F3EE&currStreakLabel=E8471F&sideNums=F5F3EE&sideLabels=E8471F&dates=A8A49A" height="170" alt="GitHub streak"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Krish-tech08&hide_border=true&background=073042&stroke=3DDC84&ring=3DDC84&fire=3DDC84&currStreak=E8F5E9&currStreakLabel=3DDC84&sideNums=E8F5E9&sideLabels=3DDC84&dates=A5D6A7" height="170"/>
 
-<details>
-<summary><b>📈 Open the Profiler (contribution graph)</b></summary>
-<br/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Krish-tech08&bg_color=073042&color=E8F5E9&line=3DDC84&point=FFFFFF&area=true&area_color=0F9D58&hide_border=true" width="100%"/>
-</details>
-
-<details>
-<summary><b>🎖️ Achievements unlocked</b></summary>
-<br/>
-
-| | Achievement | |
-|:-:|---|---|
-| 🦈 | **Pull Shark** | Merged pull requests like a pro |
-| 🎉 | **YOLO** | Merged a PR without review — shipped it! |
-| 🧊 | **Arctic Code Vault** | Code frozen in the Arctic for 1,000 years |
-
-</details>
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/Krish-tech08/Krish-tech08/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Krish-tech08/Krish-tech08/output/github-contribution-grid-snake-dark.svg"/>
+  <img src="https://raw.githubusercontent.com/Krish-tech08/Krish-tech08/output/github-contribution-grid-snake.svg" width="100%" alt="Snake eating my contribution graph"/>
+</picture>
 
 </div>
 
-<!-- ═══════════════════ BUILD SUCCESSFUL ═══════════════════ -->
+<br/>
+
+<!-- ═══════════ FOOTER ═══════════ -->
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=900&color=3DDC84&center=true&vCenter=true&width=640&lines=%24+.%2Fgradlew+assembleRelease;BUILD+SUCCESSFUL+%E2%9C%85;%F0%9F%A4%9D+Intent.ACTION_COLLABORATE+%E2%86%92+Let's+build!" alt="build successful"/>
+<a href="mailto:krishchaurasia890@gmail.com"><img src="./assets/footer.svg" width="100%" alt="Let's build something useful together."/></a>
 
-<a href="mailto:krishchaurasia890@gmail.com"><img src="https://img.shields.io/badge/startActivity()-Let's%20Build%20Together-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=073042"/></a>
+<a href="mailto:krishchaurasia890@gmail.com"><img src="https://img.shields.io/badge/Get%20in%20touch%20↗-E8471F?style=for-the-badge" alt="Get in touch"/></a>
+<a href="https://krish.catalystcorestudios.com/#contact"><img src="https://img.shields.io/badge/Contact%20form-0E1410?style=for-the-badge" alt="Contact form"/></a>
+<img src="https://komarev.com/ghpvc/?username=Krish-tech08&color=0E1410&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
 
-<sub>Compiled with ❤️, ☕ and way too many emulator restarts · <b>Build. Experiment. Ship. Learn. Grow.</b></sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3DDC84,50:0F9D58,100:073042&height=130&section=footer" width="100%"/>
+<sub>Android Developer · Indie App Builder · <b>Build. Experiment. Ship. Learn. Grow.</b></sub>
 
 </div>
