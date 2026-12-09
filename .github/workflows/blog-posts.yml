@@ -16,6 +16,6 @@ jobs:
         with:
           feed_list: "https://krishjournal.hashnode.dev/rss.xml"
           max_post_count: 5
-          template: "- **[$title]($url)** · <code>$date</code>$newline"
+          template: "<a href=\"$url\"><b>$title</b></a> · <code>$date</code><br/>$newline"
           date_format: "mmm d, yyyy"
           commit_message: "Update latest blog posts"
