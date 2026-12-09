@@ -203,8 +203,7 @@ Passport and ID photos straight from your phone — standard or custom sizes, ba
 <!-- ═══════════ 06 BLOG ═══════════ -->
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-blog-dark.svg"/><img src="./assets/h-blog-light.svg" width="100%" alt="06 Blog"/></picture>
 
-<!-- BLOG-POST-LIST:START -->
-- **[Why I Chose Android Development](https://krishjournal.hashnode.dev/why-i-chose-android-development)** · <code>Jun 27, 2026</code>
+<!-- BLOG-POST-LIST:START -->- **[Why I Chose Android Development](https://krishjournal.hashnode.dev/why-i-chose-android-development)** · <code>Jun 26, 2026</code>
 <!-- BLOG-POST-LIST:END -->
 
 <sub>From <b>[Krish's Engineering Journal ↗](https://krishjournal.hashnode.dev)</b> — updated automatically every day.</sub>
