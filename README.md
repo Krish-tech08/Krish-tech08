@@ -3,7 +3,7 @@
 
 <a href="https://krish.catalystcorestudios.com/"><img src="./assets/banner.svg" width="100%" alt="Krish Chaurasia — Android Developer and Indie App Builder, founder of CatalystCore Studios"/></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=17&duration=2600&pause=900&color=E8471F&center=true&vCenter=true&width=760&height=40&lines=%3E+Building+Android+apps+people+actually+use;%3E+5+apps+live+%C2%B7+4.9%E2%98%85+average+%C2%B7+755%2B+installs;%3E+Kotlin+%2B+Jetpack+Compose+%E2%80%94+idea+%E2%86%92+Play+Store" alt="Building Android apps people actually use"/>
+<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=17&duration=2600&pause=900&color=E8471F&center=true&vCenter=true&width=760&height=40&lines=%3E+Building+Android+apps+people+actually+use;%3E+5+apps+live+%C2%B7+4.9%E2%98%85+average+%C2%B7+840%2B+installs;%3E+Kotlin+%2B+Jetpack+Compose+%E2%80%94+idea+%E2%86%92+Play+Store" alt="Building Android apps people actually use"/>
 
 <a href="https://krish.catalystcorestudios.com/"><img src="https://img.shields.io/badge/Portfolio-E8471F?style=for-the-badge&logo=googlechrome&logoColor=F5F3EE" alt="Portfolio"/></a>
 <a href="https://play.google.com/store/apps/developer?id=CatalystCore+Studios"><img src="https://img.shields.io/badge/Google%20Play-0E1410?style=for-the-badge&logo=googleplay&logoColor=E8471F" alt="Google Play"/></a>
@@ -14,7 +14,7 @@
 
 <br/><br/>
 
-<img src="./assets/stats.svg" width="100%" alt="5 apps on Google Play · 4.9★ average rating · 755+ total installs · 45+ Play Store reviews"/>
+<img src="./assets/stats.svg" width="100%" alt="5 apps on Google Play · 4.9★ average rating · 840+ total installs · 46+ Play Store reviews"/>
 
 </div>
 
@@ -56,7 +56,7 @@ Right now I'm building **[CatalystCore Studios](https://www.catalystcorestudios.
 <td width="110" align="center" valign="top"><a href="https://play.google.com/store/apps/details?id=com.catlystcore.pdfandimagetoolkit"><img src="./assets/apps/pdf-image-toolkit.png" width="88" alt="PDF & Image Toolkit icon"/></a></td>
 <td valign="top">
 
-**PDF & IMAGE TOOLKIT** &nbsp;·&nbsp; ⭐ **4.9** · 27 reviews · **474** installs
+**PDF & IMAGE TOOLKIT** &nbsp;·&nbsp; ⭐ **4.9** · 28 reviews · **517** installs
 
 One offline toolkit for everyday file tasks — a built-in PDF Viewer, Word & PowerPoint to PDF, and 15+ PDF and 13+ image tools to merge, split, compress, convert, resize and crop. All private, on-device.
 
@@ -80,7 +80,7 @@ Turns real-life habits and goals into an RPG — create quests, earn XP, climb l
 <td align="center" valign="top"><a href="https://play.google.com/store/apps/details?id=com.catlystcore.bulkfilerename"><img src="./assets/apps/bulk-file-renamer.png" width="88" alt="Bulk File Renamer icon"/></a></td>
 <td valign="top">
 
-**BULK FILE RENAMER** &nbsp;`NEW`&nbsp; ⭐ **4.9** · **58** installs
+**BULK FILE RENAMER** &nbsp;`NEW`&nbsp; ⭐ **4.9** · **100+** installs
 
 Rename many files at once — replace text, add a prefix or suffix, number files or change extensions, stack rules, preview every new name first and undo from History. Pro adds regex, presets and subfolders.
 
@@ -131,7 +131,7 @@ Passport and ID photos straight from your phone — standard or custom sizes, ba
 <td valign="top">
 
 `01` &nbsp;Founded and lead the studio end to end — product direction, priorities and release decisions<br/>
-`02` &nbsp;Shipped 5 Android apps to Google Play, rated 4.9★ on average with 750+ installs<br/>
+`02` &nbsp;Shipped 5 Android apps to Google Play, rated 4.9★ on average with 800+ installs<br/>
 `03` &nbsp;Built and launched paid features on Google Play Billing — lifetime unlocks, monthly plans and 7-day passes — and converted free users into paying customers<br/>
 `04` &nbsp;Ran marketing and Google Ads campaigns to acquire users, and wrote the Play Store listings<br/>
 `05` &nbsp;Designed and built the apps in Kotlin and Jetpack Compose, offline-first with files kept on-device<br/>
